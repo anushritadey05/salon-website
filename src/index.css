@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fff7fb;
+  color: #2d1b24;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* DARK MODE */
+.dark {
+  background: #050505;
+  color: white;
+}
+
+.dark section {
+  background: #050505 !important;
+}
+
+.dark .bg-white {
+  background: #111 !important;
+}
+
+.dark .text-gray-600,
+.dark .text-gray-700 {
+  color: #ddd !important;
+}
+
+.dark .bg-pink-50 {
+  background: #111 !important;
+}
+
+/* AMBIENT GLOW */
+body::before {
+  content: "";
+  position: fixed;
+  width: 400px;
+  height: 400px;
+
+  background: radial-gradient(
+    circle,
+    rgba(255, 105, 180, 0.15),
+    transparent 70%
+  );
+
+  pointer-events: none;
+
+  top: 20%;
+  left: 20%;
+
+  z-index: -1;
+
+  filter: blur(40px);
+}
+* {
+  cursor: none;
+}
